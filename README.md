@@ -1,7 +1,7 @@
 <div align="center">
  
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:111827,100:1d4ed8&height=220&section=header&text=Kajal%20Patel&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Aspiring%20Software%20Engineer%20%E2%80%A2%20Backend%20%26%20Full-Stack%20Developer&descAlignY=60&descSize=15" width="100%" alt="Kajal Patel - Aspiring Software Engineer, Backend and Full-Stack Developer, LeetCode Knight, GfG Campus Mantri" title="Kajal Patel - Aspiring Software Engineer & Backend and Full-Stack Developer"
-/>
+<img src="https://capsule-render.vercel.app/api
+type=waving&color=0:090d16,50:111827,100:1d4ed8&height=220&section=header&text=Kajal%20Patel&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Aspiring%20Software%20Engineer%20%E2%80%A2%20Backend%20%26%20Full-Stack%20Developer&descAlignY=60&descSize=15" width="100%" alt="Kajal Patel - Aspiring SoftwareEngineer, Backend and Full-Stack Developer, LeetCode Knight, GfG Campus Mantri" title="Kajal Patel - Aspiring Software Engineer & Backend and Full-StackDeveloper"/>
 
 <p><strong>Aspiring Software Engineer • Backend & Full-Stack Developer • LeetCode Knight • GfG Campus Mantri</strong></p>
 
