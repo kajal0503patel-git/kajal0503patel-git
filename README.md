@@ -210,7 +210,7 @@ I believe good software comes from understanding fundamentals deeply. I focus on
 
 ## Contact
 
-- Email: [YOUR_EMAIL](mailto:YOUR_EMAIL)
+- Email: kajal.0503patel@gmail.com
 - Portfolio: [kajal-portfolio-three.vercel.app](https://kajal-portfolio-three.vercel.app)
 - LinkedIn: [linkedin.com/in/YOUR_LINKEDIN](https://www.linkedin.com/in/YOUR_LINKEDIN/)
 - GitHub: [github.com/kajal0503patel-git](https://github.com/kajal0503patel-git)
