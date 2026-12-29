@@ -157,4 +157,5 @@ Currently, I serve as a **GfG Campus Mantri** and actively contribute as a devel
   </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:111827,100:1d4ed8&height=110&section=footer" width="100%" alt="Amit Kumar Ghosh Footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:111827,100:1d4ed8&height=110&section=footer" width="100%" alt="Kajal Patel Footer"
+ />
