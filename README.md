@@ -1,23 +1,89 @@
-Hi there, I'm Kajal Patel 👋
+<div align="center">
+  <img src="https://vercel.app" width="100%" />
 
-Aspiring Software Engineer | Backend & Full-Stack Developer
-🎓 B.Tech CSE Student (Bhopal) | 🏆 LeetCode Knight | 🟢 GfG Campus Mantri
+  <img src="https://demolab.com" alt="Typing SVG" />
 
-🛠️ Tech Stack
+  <p>
+    <a href="https://vercel.app" target="_blank">
+      <img src="https://shields.io" />
+    </a>
+    <a href="https://linkedin.com" target="_blank">
+      <img src="https://shields.io" />
+    </a>
+    <a href="https://github.com" target="_blank">
+      <img src="https://shields.io" />
+    </a>
+    <img src="https://shields.io" />
+  </p>
+</div>
 
-• Languages: Java, JavaScript, SQL
-• Backend: Spring Boot, Node.js, REST APIs, Redis, MySQL
-• Frontend: React.js, HTML5, CSS3
-• Core Concepts: Data Structures & Algorithms (DSA), System Design (LLD/HLD), AI Integrations
+---
 
-🚀 Featured Projects
+## 👩‍💻 About Me
 
-• High-Throughput URL Shortener: Built with Spring Boot, Redis (cache-aside pattern), and MySQL for low-latency redirects.
-• Full-Stack Food Delivery App: End-to-end food ordering web application built with JavaScript.
-• Task Manager (Full-Stack): Task management system with dedicated frontend and backend architecture.
-• ERP System: Enterprise workflow and resource management module.
+I am **Kajal Patel**, a Computer Science Engineering student at **NRI Institute of Information Science and Technology, Bhopal**, passionate about **Backend Engineering**, **Full-Stack Development**, **Data Structures & Algorithms**, and **System Design**.
 
-🌐 Connect with Me
+- 🔭 Currently building scalable backend architectures and AI-integrated full-stack web applications.
+- 🧩 Consistent problem solver (**LeetCode Knight**) focused on writing clean, optimized code.
+- 🌱 Actively exploring **Distributed Systems**, **Caching Strategies (Redis)**, and **Cloud Technologies**.
+- 🤝 **GfG Campus Mantri** & active member of **GDG Bhopal**, eager to collaborate on community projects and open-source tools.
 
-• Portfolio: kajal-portfolio-three.vercel.app
-• LinkedIn: linkedin.com/in/kajal-patel-sde
+---
+
+## 🛠️ Technology Stack
+
+<div align="center">
+  <img src="https://skillicons.dev" />
+</div>
+
+### Languages
+![Java](https://shields.io)
+![JavaScript](https://shields.io)
+![SQL](https://shields.io)
+
+### Backend & Databases
+![Spring Boot](https://shields.io)
+![Node.js](https://shields.io)
+![Express](https://shields.io)
+![REST APIs](https://shields.io)
+![MySQL](https://shields.io)
+![Redis](https://shields.io)
+
+### Frontend & Tools
+![React](https://shields.io)
+![HTML5](https://shields.io)
+![CSS3](https://shields.io)
+![Git](https://shields.io)
+
+### Core Computer Science
+![DSA](https://shields.io)
+![System Design](https://shields.io)
+![OOP](https://shields.io)
+![DBMS](https://shields.io)
+![OS](https://shields.io)
+![CN](https://shields.io)
+
+---
+
+## 🚀 Featured Architecture & Projects
+
+<div align="center">
+  <img src="https://demolab.com" alt="Architecture Pipeline" />
+</div>
+
+- 🔗 **[High-Throughput URL Shortener](https://github.com)** — Scalable URL shortening service engineered with **Spring Boot**, **Redis (Cache-Aside pattern)**, and **MySQL** for ultra-fast redirection.
+- 🍔 **[Full-Stack Food Delivery Platform](https://github.com)** — End-to-end food ordering application with cart management, order flow, and responsive UI.
+- ✅ **[Task Manager (Frontend + Backend)](https://github.com)** — Full-stack productivity app with clean separation of client and server layers.
+- 🏢 **[ERP Management System](https://github.com)** — Modular resource and workflow management system built in JavaScript.
+- 💻 **[LeetCode Daily Problem Solving](https://github.com)** — Consistent daily DSA solutions in Java covering arrays, trees, graphs, and dynamic programming.
+
+---
+
+## 📊 GitHub Activity & Stats
+
+<div align="center">
+  <img src="https://vercel.app" height="165" />
+  <img src="https://vercel.app" height="165" />
+</div>
+
+<img src="https://vercel.app" width="100%" />
